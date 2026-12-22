@@ -21,6 +21,7 @@
 [![Android](https://img.shields.io/badge/Android-8.0%2B-C6FF3D?style=flat-square&logo=android&logoColor=white&labelColor=1A1E16)](#-instalación)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.2-C6FF3D?style=flat-square&logo=kotlin&logoColor=white&labelColor=1A1E16)](https://kotlinlang.org)
 [![Jetpack Compose](https://img.shields.io/badge/Compose-Material_3-C6FF3D?style=flat-square&logo=jetpackcompose&logoColor=white&labelColor=1A1E16)](https://developer.android.com/compose)
+[![Desarrollador verificado](https://img.shields.io/badge/Desarrollador-verificado-C6FF3D?style=flat-square&logo=googleplay&logoColor=white&labelColor=1A1E16)](https://developer.android.com/developer-verification)
 
 <br />
 
@@ -203,6 +204,11 @@ toque.
 > [!IMPORTANT]
 > DarmixFit **no está en Google Play**: se distribuye como APK desde este repositorio. Las
 > actualizaciones llegan dentro de la app, no hace falta volver a descargarla a mano.
+>
+> Cada APK está **firmado por el desarrollador** y la app está **registrada en la
+> [verificación de desarrolladores de Android](https://developer.android.com/developer-verification)**
+> con esa misma firma. Cuando Google exija este registro para instalar apps fuera de Google Play,
+> DarmixFit se podrá seguir instalando sin advertencias de desarrollador no verificado.
 
 <br />
 
@@ -364,6 +370,7 @@ DarmixFit/app/src/main/java/com/darmix/darmixfit/
 - ✅ Sin anuncios, rastreo ni telemetría
 - ✅ La única conexión es a GitHub, para buscar actualizaciones
 - ✅ Desinstalar la app borra todos tus datos
+- ✅ APK firmado y registrado en la verificación de desarrolladores de Android
 
 <br />
 
