@@ -21,7 +21,7 @@
 [![Android](https://img.shields.io/badge/Android-8.0%2B-C6FF3D?style=flat-square&logo=android&logoColor=white&labelColor=1A1E16)](#-instalación)
 [![Kotlin](https://img.shields.io/badge/Kotlin-2.2-C6FF3D?style=flat-square&logo=kotlin&logoColor=white&labelColor=1A1E16)](https://kotlinlang.org)
 [![Jetpack Compose](https://img.shields.io/badge/Compose-Material_3-C6FF3D?style=flat-square&logo=jetpackcompose&logoColor=white&labelColor=1A1E16)](https://developer.android.com/compose)
-
+[![Desarrollador verificado](https://img.shields.io/badge/Desarrollador-verificado-C6FF3D?style=flat-square&logo=googleplay&logoColor=white&labelColor=1A1E16)](https://developer.android.com/developer-verification)
 
 <br />
 
