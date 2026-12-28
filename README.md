@@ -39,7 +39,7 @@
 
 ## 🏋️ Acerca de DarmixFit
 
-**DarmixFit** es una app de Android para entrenar fuerza **sin olvidar la rutina**. Abres la app, ves el
+**DarmixFit** es una app de Android para entrenar en casa **sin olvidar la rutina**. Abres la app, ves el
 ejercicio que toca, completas la serie y el descanso arranca solo. Cuando suena la campana, ya sabes
 qué sigue.
 
