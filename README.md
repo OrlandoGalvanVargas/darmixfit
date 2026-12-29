@@ -86,7 +86,7 @@ La serie actual aparece en la pantalla de bloqueo. Toca **Completar serie** y el
 
 ### 🔔 Una campana propia
 El aviso de fin de descanso es un sonido **sintetizado por código**, único de DarmixFit. Si usas
-audífonos, suena **solo en ellos**.
+audífonos, suena **solo en ellos puestos**.
 
 </td>
 </tr>
